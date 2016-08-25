@@ -1,13 +1,13 @@
-# Install Entitas
-Each [release](https://github.com/sschmid/Entitas-CSharp/releases) is published with zip files which contain all source files you need:
+# Инсталляция Entitas
+Каждый [релиз](https://github.com/sschmid/Entitas-CSharp/releases) публикуется с архивом в формате zip который содержит все исходные файлы которые вам необходимы:
 
-- For C# projects use [**Entitas-CSharp.zip**](https://github.com/sschmid/Entitas-CSharp/blob/master/bin/Entitas-CSharp.zip?raw=true)
-- For Unity projects use [**Entitas-Unity.zip**](https://github.com/sschmid/Entitas-CSharp/blob/master/bin/Entitas-Unity.zip?raw=true)
+- Для проекта на C# используйте [**Entitas-CSharp.zip**](https://github.com/sschmid/Entitas-CSharp/blob/master/bin/Entitas-CSharp.zip?raw=true)
+- Для проекта на Unity используйте [**Entitas-Unity.zip**](https://github.com/sschmid/Entitas-CSharp/blob/master/bin/Entitas-Unity.zip?raw=true)
 
-# First steps
+# Первый шаг
 
-### C# project
-Add the contents of Entitas-CSharp.zip to your project. If you want to use the code generator you can create yourself a simple helper console application which you can run as a post compile command. 
+### C# проект
+Добавьте содержимое архива в ваш проект. Если вы желаете пользоваться кодогенерацией, вы должны самостоятельно создать вспомогательное консольное приложение, которое необходимо запускать после компиляции.
 
 ```csharp
 using System;
@@ -62,9 +62,9 @@ The project file must be updated in order to recognize the generated files. Add 
 ```
 
 ### Unity project
-Copy the contents of Entitas-Unity.zip to your Assets folder in your project.
+Скопировать содержимое архива Entitas-Unity.zip в папку Assets которая находится в папке вашего проекта.
 
-Open the Entitas Preferences from the Menu Bar -> Entitas -> Preferences...
+Откройте пункт меню Entitas Preferences находящийся в Menu Bar -> Entitas -> Preferences...
 
 ![Entitas Preferences](https://raw.githubusercontent.com/sschmid/Entitas-CSharp/develop/Readme/Images/Entitas.Unity.VisualDebugging-Preferences.png)
 
